@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root generatedAt="2026-04-22T10:15:00Z">
+
+  <!-- User Profile Schema -->
+  <user id="U1023">
+    <name>
+      <first>Arjun</first>
+      <last>Mehta</last>
+    </name>
+    <contact>
+      <email>arjun.mehta@example.com</email>
+      <phone countryCode="+91">9876543210</phone>
+    </contact>
+    <preferences>
+      <theme>dark</theme>
+      <notifications enabled="true"/>
+    </preferences>
+  </user>
+
+  <!-- E-commerce Order Schema -->
+  <order orderId="ORD-7781" status="shipped">
+    <customerRef>U1023</customerRef>
+    <items>
+      <item sku="SKU-11">
+        <name>Wireless Mouse</name>
+        <quantity>2</quantity>
+        <price currency="INR">599.99</price>
+      </item>
+      <item sku="SKU-77">
+        <name>Mechanical Keyboard</name>
+        <quantity>1</quantity>
+        <price currency="INR">3499.00</price>
+      </item>
+    </items>
+    <shipping>
+      <address>
+        <line1>221B Baker Street</line1>
+        <city>Patna</city>
+        <postalCode>800001</postalCode>
+      </address>
+      <method>Express</method>
+    </shipping>
+  </order>
+
+  <!-- IoT Sensor Data Schema -->
+  <sensorData deviceId="DEV-991" type="temperature">
+    <location lat="25.5941" lon="85.1376"/>
+    <readings>
+      <reading timestamp="2026-04-22T09:00:00Z">32.5</reading>
+      <reading timestamp="2026-04-22T10:00:00Z">33.1</reading>
+      <reading timestamp="2026-04-22T11:00:00Z">34.0</reading>
+    </readings>
+    <unit>Celsius</unit>
+  </sensorData>
+
+  <!-- Blog Content Schema -->
+  <blogPost id="BP-55">
+    <title>Getting Started with AI</title>
+    <author ref="U1023"/>
+    <tags>
+      <tag>AI</tag>
+      <tag>Machine Learning</tag>
+      <tag>Beginner</tag>
+    </tags>
+    <content>
+      <![CDATA[
+        This is a beginner-friendly guide to understanding artificial intelligence concepts.
+      ]]>
+    </content>
+    <publishedAt>2026-04-20</publishedAt>
+  </blogPost>
+
+  <!-- Financial Transaction Schema -->
+  <transaction txnId="TXN-99001" type="debit">
+    <account>ACC-7788</account>
+    <amount currency="INR">1250.75</amount>
+    <category>Food</category>
+    <timestamp>2026-04-22T08:45:00Z</timestamp>
+    <metadata>
+      <merchant>Swiggy</merchant>
+      <mode>UPI</mode>
+    </metadata>
+  </transaction>
+
+  <!-- Random Nested Schema -->
+  <analytics>
+    <metrics>
+      <metric name="pageViews">1540</metric>
+      <metric name="bounceRate">47.3</metric>
+      <metric name="conversionRate">3.8</metric>
+    </metrics>
+    <dimensions>
+      <dimension name="country">India</dimension>
+      <dimension name="device">Mobile</dimension>
+    </dimensions>
+  </analytics>
+
+</root>
